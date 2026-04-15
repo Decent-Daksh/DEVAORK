@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    img {
+        width: 12em;
+        height: 3em;
+    }
+}
+
+#alertArea{
+    margin:0 auto;
+    margin-top: 1em;
+    width: 30%;
+    border: 5px solid rgb(219, 2, 2);
+    border-radius: 10px;
+    padding: 1em 2em;
+    color: rgb(219, 2, 2);
+    font-weight: 900;
+    font-family: sans-serif;
+    display: none;
+}
+
+
+main{
+    width: 30%;
+    margin: 2em auto;
+    margin-bottom: 4em;
+    border: 2px solid silver;
+    border-radius: 10px;
+    padding: 2em 2em;
+    section{
+        display: flex;
+        flex-direction: column;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        font-family: Arial, Helvetica, sans-serif;
+        h2{
+            font-size: 2em;
+            margin-bottom: 1em;
+            font-weight: 400;
+        }
+        input {
+            width: 100%;
+            margin-bottom: 1em;
+            padding: 0.5em;
+            border: 1px solid silver;
+            border-radius: 5px;
+        }
+        button{
+            width: 100%;
+            padding: 0.5em;
+            border: none;
+            border-radius: 25px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+    }
+    div{
+        width: 100%;
+        margin-top: 2em;
+        border-top: 1px solid rgb(142, 141, 141);
+        p a{
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+    }
+    p{
+        margin: 0.5em 0;
+    }
+}
+
+@media screen and (max-width: 768px){
+    #alertArea,
+    main{
+        width: 80%;
+    }
+    
+}
+
+footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em 0;
+    padding-top: 2em;
+    border-top: 2px solid silver;
+    font-family:Arial, Helvetica, sans-serif;
+    p{
+        font-size: 0.8em;
+        padding: 0 1em;
+        color: #007bff;
+    }
+    p:hover{
+        text-decoration: underline;
+        color:rgb(255, 174, 0);
+    }
+}
+ 
+
+.copyRight{
+    font-size: 0.8em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:Arial, Helvetica, sans-serif;
+}

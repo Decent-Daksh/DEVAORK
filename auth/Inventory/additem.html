@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Items</title>
+    <!-- <link rel="stylesheet" href="Home.css"> -->
+    <!-- <script src="HomeScript.js"></script> -->
+</head>
+<body>
+    <div id="additem" style="display: felx;">
+        <img src="./images/close.png" onclick="closebtn()" title="close" class="closebtn">
+        <form method="post" action="#">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="addname">
+            </div>
+            <div>
+                <label for="category">Category:</label>
+                <input type="text" name="category" id="addcategory" list="category">
+                <datalist id="category">
+                    <option value="Audio and Speakers">
+                    <option value="Batteries and charger and Accessories">
+                    <option value="Boards">
+                    <option value="Cammera and Accessories">
+                    <option value="Diode">
+                    <option value="Displays">
+                    <option value="IC and Mosfet">
+                    <option value="LDR">
+                    <option value="LED's and LED's Matrix">
+                    <option value="Micro Controller">
+                    <option value="Motors and Motors drivers">
+                    <option value="Regulators">
+                    <option value="Relays and Switches">
+                    <option value="Remotes and joy sticks">
+                    <option value="Resistance">
+                    <option value="Robots and Accessories">
+                    <option value="Sensor and Modules">
+                    <option value="Sockets and connector clips">
+                    <option value="Tools">
+                    <option value="Wires and cables">
+                  </datalist>
+            </div>
+            <div>
+                <label for="brand">Brand:</label>
+                <input type="text" name="brand" id="addbrand">
+            </div>
+            <div>
+                <label for="tags">Tags:</label>
+                <input type="text" name="tags" id="addtags">
+            </div>
+            <div>
+                <label for="discription">Discription:</label>
+                <textarea name="discription" id="adddiscription" rows="2" cols="23"></textarea>
+            </div>
+            <div>
+                <label for="stock">Stock:</label>
+                <input type="text" name="stock" id="addstock">
+            </div>
+            <div>
+                <label for="threshold">Threshold:</label>
+                <input type="text" name="threshold" id="addthreshold">
+            </div>
+            <div>
+                <label for="original_price">Original Price:</label>
+                <input type="text" name="original_price" id="addoriginal_price">
+            </div>
+            <div>
+                <label for="discount_price">Discount Price:</label>
+                <input type="text" name="discount_price" id="adddiscount_price">
+            </div>            
+            <div id="divOfAddsubmit">
+                <button type="submit" name="addsubmit" id="addsubmit" title="submit">Add Item</button>
+            </div>            
+        </form>
+    </div>
+</body>
+</html>

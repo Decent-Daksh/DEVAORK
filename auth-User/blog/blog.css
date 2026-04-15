@@ -1,0 +1,24 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 50px;
+}
+h1 {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 1.2em;
+}
+a:hover {
+    text-decoration: underline;
+}

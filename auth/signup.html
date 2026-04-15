@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devaok Sign Up</title>
+    <link rel="stylesheet" href="auth/signup.css">
+    <script defer src="auth/signup.js"></script>
+</head>
+<body>
+    <header>
+        <img src="../images-used/logoname.png" alt="Devaok Logo">
+    </header>
+    <div id="alertArea"></div>
+    <main>
+        <section>
+            <h2>Create Account</h2>
+            <form id="signup-form" method="post" onsubmit="sendData(event)">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="First and last name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Mail address" required>
+                
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="At least 6 characters" required>
+                
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" name="confirm-password" id="confirm-password" placeholder="Confirm password" required>
+                
+                <button type="submit">Create Account</button>
+            </form>
+
+            <div>
+                <p>Already have an account? <a href="login">Sign-In ></a></p>
+            </div>
+
+            <p><small>By creating an account, you agree to Devaok's <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a></small></p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Conditions of Use</p>
+        <p>Privacy Notice</p>
+        <p>Help</p>
+    </footer>
+    <div class="copyRight">
+        <p>© 2024-2025, Devaok.com, Inc. or its affiliates</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devaork</title>
+    <link rel="stylesheet" href="auth-user/HomePage/Home.css">
+    <link rel="stylesheet" href="public/global.css">
+    <
+</head>
+
+<body onload="userdetails()">
+    <header>
+        <div>
+            <!-- lOGO  -->
+            <img src="public/images-used/logoname.png" alt="logo" class="logo" onclick="home()">
+
+            <!-- Location  -->
+            <div class="location" onclick="address()">
+                <img src="public/images-used/location.svg" alt="location">
+                <!-- Delivered to Sasaram 821115  -->
+                <a id="address"></a>
+            </div>
+
+            <!-- search bar -->
+            <form onsubmit="searchProducts(event)">
+                <input type="text" placeholder="Search Devaork.in" id="search">
+                <button type="submit"><img src="public/images-used/search.svg"></button>
+            </form>
+
+            <!-- profile -->
+            <div class="username" onclick="profile()">
+                <a id="username"></a>
+                <div>
+                    <span>Account <b>&</b> Lists</span>
+                    <img src="public/images-used/arrow-down.svg">
+                </div>
+            </div>
+
+            <!-- returns and order  -->
+            <a id="returns-and-order" onclick="returnAndOrders()">
+                <div>Returns</div>
+                <strong>& Orders</strong>
+            </a>
+
+            <!-- cart -->
+            <div class="cart" onclick="cart()">
+                <img src="public/images-used/cart.svg" alt="cart">
+                <strong>Cart</strong>
+            </div>
+        </div>
+
+        <!-- navigation bar -->
+        <nav>
+            <ul>
+                <li onclick="catogery()"><a class="all"><img src="public/images-used/menu.svg"><strong>All</strong></a>
+                </li>
+                <li><a href="Blogs.html"><strong>Blogs</strong></a></li>
+                <li><a href="Services.html"><strong>Services</strong></a></li>
+                <li><a href="NewArrivels.html"><strong>New Arrivels</strong></a></li>
+                <li><a href="community.html"><strong>Community</strong></a></li>
+            </ul>
+        </nav>
+        <div class="all-menu" onmouseleave="catogery()">
+            <a>Audio & Speakers</a>
+            <a>Batteries and charger and Accessories</a>
+            <a>Boards</a>
+            <a>Cammera and Accessories</a>
+            <a>Diode</a>
+            <a>Displays</a>
+            <a>Drowns and Accessories</a>
+            <a>IC and Mosfet</a>
+            <a>LDR</a>
+            <a>LED's and LED's Matrix</a>
+            <a>Micro Controller</a>
+            <a>Microphones</a>
+            <a>Motors and Motors drivers</a>
+            <a>New Arrivels</a>
+            <a>Projects</a>
+            <a>Printers</a>
+            <a>Regulators</a>
+            <a>Relays and Switches</a>
+            <a>Remotes and joy sticks</a>
+            <a>Resistance</a>
+            <a>Robots and Accessories</a>
+            <a>Sensor and Modules</a>
+            <a>Sockets and connector clips</a>
+            <a>Tools</a>
+            <a>Wires and cables</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- search items -->
+        <div id="searchedProduct">
+            <h3>Results</h3>
+            <div id="searchedProduct-container" ></div>
+            <div id="pagination"></div>
+            <hr>
+        </div>
+
+        <!-- carousel -->
+        <carousel>
+            <img src="public/images-used/1.jpg" alt="image1">
+            <img src="public/images-used/2.jpg" alt="image2">
+            <img src="public/images-used/3.jpg" alt="image3">
+        </carousel>
+
+        <!-- Produdcts -->
+        <section>
+            <h3>All Products</h3>
+            <div id="products-container" class="card-container"></div>
+        </section>
+
+        <!-- Blogs -->
+        <section>
+            <h3>Blogs</h3>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Product-Images/speakers/Rectangular 8 Ohm 0.7W Mini Speaker.jpeg" alt="image1">
+                    <div class="card-content">
+                        <h4>Blog 1</h4>
+                        <span>Author: Devaork</span>
+                        <span>Rating: 4.5</span>
+                        <p>Blog Description</p>
+                        <button>Read More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section>
+            <h3>Services</h3>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Product-Images/speakers/Round 8 Ohm 0.2W Micro Speaker.jpeg" alt="image2">
+                    <div class="card-content">
+                        <h4>Service 1</h4>
+                        <p>Service Description</p>
+                        <span>Rating: 4.5</span>
+                        <button>Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivels -->
+        <section>
+            <h3>New Arrivels</h3>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Product-Images/speakers/Small Magnetic Speaker 8 Ohm 0.5W.jpeg" alt="image2">
+                    <div class="card-content">
+                        <h4>Product 1</h4>
+                        <p>Product Description</p>
+                        <span>Price: $100</span>
+                        <span>Rating: 4.5</span>
+                        <button>Pre-Order</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEVAORK Community -->
+        <section>
+            <h3>Community</h3>
+            <div class="card-container">
+                <div class="card">
+                    <img src="public/images-used/1.jpg" alt="image1">
+                    <div class="card-content">
+                        <h4>Community 1</h4>
+                        <p>Community Description</p>
+                        <span>Aggreed</span>
+                        <button>Join Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partner companies -->
+        <section>
+            <h3>PARTNER COMPANIES</h3>
+            <div class="card-container">
+                <div class="card">
+                    <img src="public/images-used/1.jpg" alt="image1">
+                    <div class="card-content">
+                        <h4>Company 1</h4>
+                        <p>Company Description</p>
+                        <span>Rating: 4.5</span>
+                        <button>Visit Website</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <!-- footer content -->
+        <div class="Details">
+            <img src="public/images-used/logoname.png" alt="logo" class="logo">
+            <!-- <h4>DEVAORK.in</h4>
+            <p>Devaork is a platform where you can find all the products, services, blogs, and communities in one place.</p> -->
+            <div class="social-media">
+                <a href="https://www.facebook.com/"><img src="public/images-used/facebook.svg" alt="facebook"></a>
+                <a href="https://www.instagram.com/"><img src="public/images-used/instagram.svg" alt="instagram"></a>
+                <a href="https://www.X.com/"><img src="public/images-used/X.svg" alt="X" id="X"></a>
+                <a href="https://www.linkedin.com/"><img src="public/images-used/linkedin.svg" alt="linkedin"></a>
+                <a href="https://www.linkedin.com/"><img src="public/images-used/youtube.svg" alt="youtube"></a>
+            </div>
+        </div>
+
+        <div class="Services">
+            <h4>Services Offered</h4>
+            <ul>
+                <li><a href="Blogs.html">Blog Post</a></li>
+                <li><a href="#">Tech advise</a></li>
+                <li><a href="#">Customised Projects</a></li>
+                <li><a href="community.html">Devaork Community</a></li>
+                <li><a href="#">Video Tutorial</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+
+        <div class="contact-us">
+            <h4>Contact Us</h4>
+            <p>Devaork</p>
+            <p>
+                <span>Phone: 1234567890</span>
+                <span>Email:
+                    <a href="mailto:devaork@gmail.com" target="_blank">devaork@gmail.com</a>
+                </span>
+            </p>
+        </div>
+
+            <div class="term-conditions">
+            <h4>Term & Conditions</h4>
+            <ul>
+                <li><a href="Terms.html">Terms of Use</a></li>
+                <li><a href="Privacy.html">Privacy Policy</a></li>
+                <li><a href="Cookies.html">Cookies Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+    <div class="copy-right">
+        <!-- All rights reserved. -->
+        <p>&copy; 2024 Devaork. All rights reserved.</p>
+        <!-- cerrier -->
+    </div>
+</body>
+
+<script src="auth-user/HomePage/Home.js"></script>
+<script src="public/global.js"></script>
+<script src="protected/global.js"></script>
+<script src="protected/cart.js"></script>
+
+</html>

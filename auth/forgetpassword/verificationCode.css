@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  padding-top: 5px;
+  img {
+    width: 12em;
+    height: 3em;
+  }
+}
+
+main {
+  width: 25%;
+  margin: 0 auto;
+  border: 1px solid silver;
+  border-radius: 10px;
+  padding: 2em 2em;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 2em;
+  section {
+    h2 {
+      margin-bottom: 0.5em;
+      font-size: 2em;
+      font-weight: 400;
+    }
+    p {
+      font-size: 0.9em;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      margin: 1em 0;
+      label {
+        font-weight: bold;
+      }
+      input {
+        width: 100%;
+        margin-bottom: 1em;
+        padding: 0.5em;
+        border: 1px solid silver;
+        border-radius: 5px;
+      }
+      button {
+        width: 100%;
+        padding: 0.5em;
+        border: none;
+        border-radius: 25px;
+        background-color: #007bff;
+        color: white;
+        cursor: pointer;
+      }
+      small {
+        top: -1em;
+        margin-bottom: 1em;
+        color: #260097;
+      }
+      small:hover {
+        text-decoration: underline;
+        color: rgb(255, 123, 0);
+      }
+      p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        a {
+          color: rgb(255, 55, 0);
+        }
+        img {
+          width: 2em;
+          height: 2em;
+          margin-right: 0.5em;
+        }
+      }
+    }
+  }
+  aside {
+    width: 100%;
+    margin: 1.5em auto;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    h3 {
+      font-weight: 600;
+      line-height: 95%;
+      font-size: 1em;
+    }
+    p {
+      margin: 0.5em 0;
+      font-size: 0.8em;
+      a {
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  main {
+    width: 70%;
+  }
+}
+
+footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1em 0;
+  padding-top: 2em;
+  border-top: 2px solid silver;
+  font-family: Arial, Helvetica, sans-serif;
+  p {
+    font-size: 0.8em;
+    padding: 0 1em;
+    color: #007bff;
+  }
+}
+.copyRight {
+  font-size: 0.8em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}

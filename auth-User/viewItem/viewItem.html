@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devaork</title>
+    <link rel="stylesheet" href="public/global.css">
+    <link rel="stylesheet" href="auth-User/viewItem/viewItem.css">
+    <script src="public/global.js"></script>
+</head>
+<body>
+    <header>
+        <div>
+            <!-- lOGO  -->
+            <img src="public/images-used/logoname.png" alt="logo" class="logo" onclick="home()">
+
+            <!-- Location  -->
+            <div class="location" onclick="address()">
+                <img src="public/images-used/location.svg" alt="location">
+                Delivered to Sasaram 821115 
+                <a id="address"></a>
+            </div>
+
+            <!-- search bar -->
+            <form>
+                <input type="text" placeholder="Search Devaork.in">
+                <button type="submit"><img src="public/images-used/search.svg"></button>
+            </form>
+
+            <!-- profile -->
+            <div class="username" onclick="profile()">
+                <a id="username"></a>
+                <div>
+                    <span>Account <b>&</b> Lists</span>
+                    <img src="public/images-used/arrow-down.svg">
+                </div>
+            </div>
+
+            <!-- returns and order  -->
+            <a id="returns-and-order" onclick="returnAndOrders()">
+                <div>Returns</div>
+                <strong>& Orders</strong>
+            </a>
+
+            <!-- cart -->
+            <div class="cart" onclick="cart()">
+                <img src="public/images-used/cart.svg" alt="cart">
+                <strong>Cart</strong>
+            </div>
+        </div>
+
+        <!-- navigation bar -->
+        <nav>
+            <ul>
+                <li onclick="catogery()"><a class="all"><img src="public/images-used/menu.svg"><strong>All</strong></a>
+                </li>
+                <li><a href="Blogs.html"><strong>Blogs</strong></a></li>
+                <li><a href="Services.html"><strong>Services</strong></a></li>
+                <li><a href="NewArrivels.html"><strong>New Arrivels</strong></a></li>
+                <li><a href="community.html"><strong>Community</strong></a></li>
+            </ul>
+        </nav>
+        <div class="all-menu" onmouseleave="catogery()">
+            <a>Audio & Speakers</a>
+            <a>Batteries and charger and Accessories</a>
+            <a>Boards</a>
+            <a>Cammera and Accessories</a>
+            <a>Diode</a>
+            <a>Displays</a>
+            <a>Drowns and Accessories</a>
+            <a>IC and Mosfet</a>
+            <a>LDR</a>
+            <a>LED's and LED's Matrix</a>
+            <a>Micro Controller</a>
+            <a>Microphones</a>
+            <a>Motors and Motors drivers</a>
+            <a>New Arrivels</a>
+            <a>Projects</a>
+            <a>Printers</a>
+            <a>Regulators</a>
+            <a>Relays and Switches</a>
+            <a>Remotes and joy sticks</a>
+            <a>Resistance</a>
+            <a>Robots and Accessories</a>
+            <a>Sensor and Modules</a>
+            <a>Sockets and connector clips</a>
+            <a>Tools</a>
+            <a>Wires and cables</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="product-container">
+            <div id="product-image">
+                <img src="Product-Images/microphone/Adafruit 12S MEMS Microphone.jpg" id="mainImage">
+                <div id="list-of-product-images">
+                    <img src="#">
+                    <img src="#">
+                    <img src="#">
+                    <img src="#">
+                </div>
+            </div>
+            <div id="product-details">
+                <p id="product-name">name</p>
+                <div id="price">
+                    <span id="discount-percentage">discount % Off</span>
+                    <span id="discount-price">discount rate</span>
+                    <span id="original-price"> original price</span>
+                </div>
+                <!-- properties -->
+                <table id="product-properties">
+                    <tr>
+                        <td><b>Brand</b></td><td>Odams</td>
+                    </tr>
+                    <tr>
+                        <td><b>Dimension</b></td><td>12X30 mm</td>
+                    </tr>
+                    <tr>
+                        <td><b>Weight</b></td><td>47 gram</td>
+                    </tr>
+                </table>
+                <div id="product-rating">rating</div>
+                <div id="order">
+                    <button id="add-to-cart">Add to Cart</button>
+                    <button id="buy-now">Buy Now</button>
+                </div>
+                <h2>About this item</h2>
+                <ul id="product-description">
+                    <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio, dignissimos asperiores. Fugit, tempore! Recusandae, illo? Saepe dicta, perferendis at voluptatum, corrupti cumque animi sit quia quae minima unde sunt aspernatur.</li>
+                    <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias accusamus nesciunt eius praesentium distinctio voluptates. Provident hic modi dolorum quia repudiandae, obcaecati numquam.</li>
+                    <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio, dignissimos asperiores. Fugit, tempore! Recusandae, illo? Saepe dicta, perferendis at voluptatum, corrupti cumque animi sit quia quae minima unde sunt aspernatur.</li>
+                    <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias accusamus nesciunt eius praesentium distinctio voluptates. Provident hic modi dolorum quia repudiandae, obcaecati numquam.</li>
+                    <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio, dignissimos asperiores. Fugit, tempore! Recusandae, illo? Saepe dicta, perferendis at voluptatum, corrupti cumque animi sit quia quae minima unde sunt aspernatur.</li>
+                    <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestias accusamus nesciunt eius praesentium distinctio voluptates. Provident hic modi dolorum quia repudiandae, obcaecati numquam.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="Details">
+            <img src="public/images-used/logoname.png" alt="logo" class="logo">
+            <div class="social-media">
+                <a href="https://www.facebook.com/"><img src="public/images-used/facebook.svg" alt="facebook"></a>
+                <a href="https://www.instagram.com/"><img src="public/images-used/instagram.svg" alt="instagram"></a>
+                <a href="https://www.X.com/"><img src="public/images-used/X.svg" alt="X" id="X"></a>
+                <a href="https://www.linkedin.com/"><img src="public/images-used/linkedin.svg" alt="linkedin"></a>
+                <a href="https://www.linkedin.com/"><img src="public/images-used/youtube.svg" alt="youtube"></a>
+            </div>
+        </div>
+
+        <div class="Services">
+            <h4>Services Offered</h4>
+            <ul>
+                <li><a href="Blogs.html">Blog Post</a></li>
+                <li><a href="#">Tech advise</a></li>
+                <li><a href="#">Customised Projects</a></li>
+                <li><a href="community.html">Devaork Community</a></li>
+                <li><a href="#">Video Tutorial</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+
+        <div class="contact-us">
+            <h4>Contact Us</h4>
+            <p>Devaork</p>
+            <p>
+                <span>Phone: 1234567890</span>
+                <span>Email:
+                    <a href="mailto:devaork@gmail.com" target="_blank">devaork@gmail.com</a>
+                </span>
+            </p>
+        </div>
+
+        <div class="term-conditions">
+            <h4>Term & Conditions</h4>
+            <ul>
+                <li><a href="Terms.html">Terms of Use</a></li>
+                <li><a href="Privacy.html">Privacy Policy</a></li>
+                <li><a href="Cookies.html">Cookies Policy</a></li>
+                <ul>
+        </div>
+    </footer>
+    <div class="copy-right">
+        <p>&copy; 2024 Devaork. All rights reserved.</p>
+    </div>
+</body>
+</html>

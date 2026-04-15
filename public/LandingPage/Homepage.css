@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  font-family: "Roboto"; /*for attention */
+  src: url("../font-family/static/Oswald-Bold.ttf") format("ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Roboto2"; /*for headings */
+  src: url("../font-family/poppins/Oswald-ExtraLight.ttf") format("ttf");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto3"; /*for headings */
+  src: url("../font-family/poppins/Oswald-Light.ttf") format("ttf");
+  font-weight: 900;
+  font-style: normal;
+}
+body {
+  background: linear-gradient(
+    150deg,
+    rgb(177, 177, 255),
+    rgb(237, 237, 255),
+    white,
+    rgb(237, 237, 255),
+    rgb(177, 177, 255)
+  );
+} 
+
+main {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+
+  #searchedProduct {
+    display: none;
+    h3 {
+      font-size: 2em;
+      font-weight: 600;
+      color: rgb(18, 18, 18);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #searchedProduct-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 1.5em;
+      margin-top: 0;
+    }
+    #pagination{
+      margin: 2em auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      padding: 0;
+      width: 100%;
+      .paginationbtn {
+        cursor: pointer;
+        font-weight: bolder;
+        width: 3%;
+        font-size: 2em;
+        color: rgb(0, 0, 0);
+        border: none;
+        background-color: transparent;
+      }
+    }
+    hr{
+      margin-bottom: 1em;
+    }
+  }
+
+  /* carousel start  */
+  #carousel {
+    position: relative;
+    max-width: 120%;
+    max-height: 20em;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid #ccc;
+  }
+
+  .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+
+  .slide {
+    min-width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+  }
+
+  .carousel img {
+    width: 100%;
+    display: block;
+  }
+
+  .dots {
+    text-align: center;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .dot.active {
+    background-color: #717171;
+  }
+  /* carousel ends  */
+  
+  section {
+    .main-title {
+      display: flex;
+      justify-content: space-between;
+
+      h3 {
+        font-size: 2em;
+        font-weight: 600;
+        color: rgb(18, 18, 18);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      button {
+        padding: 0.5em 1em;
+        font-weight: 600;
+        font-size: 1em;
+        border-radius: 15px;
+        border: 1px solid gainsboro;
+        color: rgb(84, 84, 84);
+      }
+    }
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 1.5em;
+      margin-top: 0;
+    }
+  }
+  
+  .card {
+    width: 15em;
+    height: 20em;
+    padding: 0.3em;
+    margin: 1em 0.3em;
+    border: 3px solid rgb(147, 147, 147);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: whitesmoke;
+    img {
+      width: 100%;
+      height: 50%;
+      border-radius: 10px 10px 0 0;
+      margin: 0 auto;
+      background-color: rgb(174, 193, 255);
+    }
+    .card-content {
+      margin-top: 0.3em;
+      padding: 0.3em;
+      display: flex;
+      flex-direction: column;
+      h4 {
+        font-size: 0.9em;
+        margin-bottom: 0.5em;
+      }
+      .price {
+        white-space: nowrap;
+        .discounted_price {
+          font-size: 1em;
+          color: rgb(224, 0, 0);
+        }
+        .original_price {
+          font-size: 0.8em;
+          opacity: 0.7;
+          span {
+            text-decoration: line-through;
+          }
+        }
+      }
+      .discount_percentage {
+        font-weight: 900;
+        margin-right: 0.5em;
+      }
+      div {
+        display: flex;
+        flex-wrap: wrap;
+        color: rgb(0, 175, 0);
+      }
+      .rating {
+        font-size: 1em;
+        margin-top: 0.5em;
+      }
+      button {
+        padding: 0.5em;
+        background-color: rgb(255, 182, 23);
+        color: white;
+        cursor: pointer;
+        border: none;
+        border-radius: 25px;
+        font-weight: bolder;
+        width: 50%;
+        margin-top: 0.5em;
+      }
+    }
+  }
+  .why-choose-us {
+    background-color: ghostwhite;
+    padding: 2em 2em;
+    margin-bottom: 2em;
+    border: 15px solid rgb(234, 234, 242);
+    border-radius: 5px;
+    h2 {
+      font-size: 1.5em;
+      font-weight: 900;
+      margin-bottom: 0.5em;
+    }
+    button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 1em;
+      padding: 1px 3px;
+      border: none;
+    }
+  }
+}
+
+/* subscribe */
+aside {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #090a43;
+  color: white;
+  padding: 2em 1em;
+  font-family: "Roboto", sans-serif;
+  img {
+    width: 2em;
+    height: 2em;
+    padding-right: 1em;
+  }
+  strong {
+    font-size: 1.5em;
+    padding-right: 1em;
+  }
+  a {
+    padding-right: 1em;
+    font-size: 1em;
+  }
+  input {
+    padding: 0.5em;
+    width: 15em;
+    text-align: center;
+    height: 1.7em;
+    border-radius: 20px;
+    font-weight: bolder;
+  }
+  button {
+    padding: 0.5em 1em;
+    height: 2.8em;
+    background-color: rgb(254, 183, 30);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+  }
+}

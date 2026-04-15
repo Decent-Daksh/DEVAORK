@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  padding-top: 5px;
+  img {
+    width: 12em;
+    height: 3em;
+  }
+}
+
+#alertArea{
+  margin:1em auto;
+  width: 30%;
+  border: 5px solid rgb(219, 2, 2);
+  border-radius: 10px;
+  padding: 1em 2em;
+  color: rgb(219, 2, 2);
+  font-weight: 900;
+  font-family: sans-serif;
+  display: none;
+}
+
+main {
+  width: 30%;
+  margin: 0 auto;
+  border: 2px solid silver;
+  border-radius: 10px;
+  padding: 2em 2em;
+  font-family: Arial, Helvetica, sans-serif;
+  section {
+    h2 {
+      margin-bottom: 0.5em;
+      font-size: 2em;
+      font-weight: 400;
+    }
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        input {
+            width: 100%;
+            margin-bottom: 1em;
+            padding: 0.5em;
+            border: 1px solid silver;
+            border-radius: 5px;
+        }
+        button{
+            width: 100%;
+            padding: 0.5em;
+            border: none;
+            border-radius: 25px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+    }
+    p{
+      margin: 1em 0;
+      margin-top: 0.5em;
+    }
+    #needHelp{
+      margin-top: 2em;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    #help{
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      a{
+        padding: 0.4em 0.5em;
+        text-decoration: none;
+        font-size: 0.8em;
+      }
+      a:hover{
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #alertArea,
+  main{
+      width: 80%;
+  }
+  
+}
+
+aside{
+  width: 30%;
+  margin: 1.5em auto;
+  display: flex;
+  flex-direction: column;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  #NewToDevaok{
+    z-index: 30;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    position: relative;
+    margin-bottom: 1em;
+  }
+  a{
+    border: 1px solid gray;
+    border-radius: 25px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5em;
+    text-decoration: none;
+    color: black;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  aside {
+    width: 80%;
+  }  
+}
+
+footer{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1em 0;
+  padding-top: 2em;
+  border-top: 2px solid silver;
+  font-family:Arial, Helvetica, sans-serif;
+  p{
+    font-size: 0.8em;
+    padding: 0 1em;
+    color: #007bff;
+  }
+}
+.copyRight{
+  font-size: 0.8em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family:Arial, Helvetica, sans-serif;
+}
